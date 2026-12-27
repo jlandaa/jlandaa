@@ -8,8 +8,8 @@ I bridge the gap between traditional Business Intelligence and modern, AI-driven
 - ⚙️ **Impact:** Proven track record of reducing manual data errors by up to **60%** and improving analytical response times by **50%** in corporate environments through automated ETL workflows, SQL optimization, and data quality controls.
 - 🎓 **Background:** Computer Engineer (UADE) with advanced certifications in Data Governance, Quality, and Analytics.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-juan--manuel--landa.netlify.app-1E293B?style=flat-square&logo=netlify&logoColor=white)](https://juan-manuel-landa.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20Manuel%20Landa-0A66C2?style=flat-square)](https://linkedin.com/in/juan-manuel-landa)
+[![Portfolio](https://img.shields.io/badge/Portfolio-juan--manuel--landa.netlify.app-1E293B?style=flat-square&logo=netlify&logoColor=white)](https://juan-manuel-landa.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20Manuel%20Landa-0A66C2?style=flat-square)](https://www.linkedin.com/in/juan-manuel-landa/)
 [![Contact](https://img.shields.io/badge/Contact-Email-1E293B?style=flat-square&logo=gmail&logoColor=white)](mailto:juanmanuel93@duck.com)
 
 ---
@@ -17,18 +17,18 @@ I bridge the gap between traditional Business Intelligence and modern, AI-driven
 ### 🚀 **Live Portfolio & Apps**
 
 <p align="left">
-  <a href="https://github.com/jlandaa/portfolio-monitor"><img src="https://raw.githubusercontent.com/jlandaa/portfolio-monitor/main/uptime.svg" alt="Streamlit Apps Status" /></a>
-  <a href="https://github.com/jlandaa/Retail-Price-Scraper/actions/workflows/etl_fravega.yml"><img src="https://raw.githubusercontent.com/jlandaa/portfolio-monitor/main/etl_status.svg" alt="ETL Frávega Status" /></a>
-  <a href="https://github.com/jlandaa/portfolio-monitor"><img src="https://raw.githubusercontent.com/jlandaa/portfolio-monitor/main/ci_status.svg?v=2" alt="CI Quality Status" /></a>
+  <a href="https://github.com/jlandaa/Portfolio-Monitor"><img src="https://raw.githubusercontent.com/jlandaa/Portfolio-Monitor/main/uptime.svg" alt="Streamlit Apps Status" /></a>
+  <a href="https://github.com/jlandaa/Retail-Price-Scraper/actions/workflows/etl_fravega.yml"><img src="https://raw.githubusercontent.com/jlandaa/Portfolio-Monitor/main/etl_status.svg" alt="ETL Frávega Status" /></a>
+  <a href="https://github.com/jlandaa/Portfolio-Monitor"><img src="https://raw.githubusercontent.com/jlandaa/Portfolio-Monitor/main/ci_status.svg?v=2" alt="CI Quality Status" /></a>
 </p>
 
 | Solution | Focus & Stack | Links |
 | :--- | :--- | :--- |
-| 🤖 **Sales AI Chatbot** | Text-to-SQL & visual analytics (`LangChain`, `BigQuery`, `Docker`, `GCP`, `Streamlit`) | [Live App](https://jml-ventas-ai.streamlit.app/) · [Code](https://github.com/jlandaa/Sales-AI-Chatbot) |
-| 📈 **ADR Dashboard** | Argentine market ETL & financial analysis (`Python`, `SQLAlchemy`, `Plotly`, `Streamlit`) | [Live App](https://jml-dashboard-adr.streamlit.app/) · [Code](https://github.com/jlandaa/ETL_ADR_Argentina) |
-| 💳 **Smart Credit ML** | Explainable credit risk model (`XGBoost`, `SHAP`, `BigQuery`, `Streamlit`) | [Live App](https://jml-smartcredit-ml.streamlit.app/) · [Code](https://github.com/jlandaa/Smart-Credit-ML) |
+| 🤖 **Sales AI Chatbot** | Text-to-SQL & visual analytics (`LangChain`, `Groq/Ollama`, `BigQuery`, `Docker`, `Streamlit`) | [Live App](https://jml-ventas-ai.streamlit.app/) · [Code](https://github.com/jlandaa/Sales-AI-Chatbot) |
+| 📈 **ADR Dashboard** | 5y quantitative ETL, Markowitz & PDF Tear Sheets (`Python`, `NumPy`, `SQLite`, `Plotly`, `Streamlit`) | [Live App](https://jml-dashboard-adr.streamlit.app/) · [Code](https://github.com/jlandaa/ETL-ADR-Argentina) |
+| 💳 **Smart Credit ML** | Explainable credit risk scoring (`XGBoost`, `SHAP`, `BigQuery`, `Looker Studio`, `Streamlit`) | [Live App](https://jml-smartcredit-ml.streamlit.app/) · [Code](https://github.com/jlandaa/Smart-Credit-ML) |
 | 🛒 **Retail Price Scraper** | Automated competitive pricing ETL (`Databricks`, `PySpark`, `Delta Lake`, `Power BI`) | [Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYzFhNWJmMzQtNTllYS00ODNkLTlkOTYtMDQyNmMzNzRiYjQ4IiwidCI6IjZjYmMyOTllLWIxZDUtNDJjZi1hMWRjLTgwNjZmMTdiN2QwNyIsImMiOjR9) · [Code](https://github.com/jlandaa/Retail-Price-Scraper) |
-| ⚙️ **Portfolio Monitor** | Serverless DataOps & CI/CD automation (`GitHub Actions`, `Python`, `Selenium`) | [Actions](https://github.com/jlandaa/Portfolio-Monitor/actions) · [Code](https://github.com/jlandaa/Portfolio-Monitor) |
+| ⚙️ **Portfolio Monitor** | Serverless DataOps & CI/CD observability (`GitHub Actions`, `Python`, `Selenium`) | [Actions](https://github.com/jlandaa/Portfolio-Monitor/actions) · [Code](https://github.com/jlandaa/Portfolio-Monitor) |
 
 ---
 
