@@ -42,7 +42,7 @@ I bridge the gap between traditional Business Intelligence and modern, AI-driven
 
 ### 🏗️ **Data & AI Architecture**
 
-[![End-to-End AI, Lakehouse & BI Architecture](./data_architecture.gif)](https://juan-manuel-landa.netlify.app)
+[![End-to-End AI, Lakehouse & BI Architecture](./data_architecture.gif)](https://juan-manuel-landa.netlify.app/en/)
 
 ---
 
