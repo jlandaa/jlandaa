@@ -18,7 +18,7 @@ I bridge the gap between traditional Business Intelligence and modern, AI-driven
 
 <p align="left">
   <a href="https://github.com/jlandaa/Portfolio-Monitor"><img src="https://raw.githubusercontent.com/jlandaa/Portfolio-Monitor/main/uptime.svg" alt="Streamlit Apps Status" /></a>
-  <a href="https://github.com/jlandaa/Retail-Price-Scraper/actions/workflows/etl_fravega.yml"><img src="https://raw.githubusercontent.com/jlandaa/Portfolio-Monitor/main/etl_status.svg" alt="ETL Frávega Status" /></a>
+  <a href="https://github.com/jlandaa/Retail-Price-Scraper/actions/workflows/etl_fravega.yml"><img src="https://raw.githubusercontent.com/jlandaa/Portfolio-Monitor/main/etl_status.svg?v=2" alt="Retail ETL Status" /></a>
   <a href="https://github.com/jlandaa/Portfolio-Monitor"><img src="https://raw.githubusercontent.com/jlandaa/Portfolio-Monitor/main/ci_status.svg?v=2" alt="CI Quality Status" /></a>
 </p>
 
