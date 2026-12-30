@@ -35,7 +35,7 @@ I bridge the gap between traditional Business Intelligence and modern, AI-driven
 ### 🏆 **Certifications & Data Governance**
 
 - <a href="https://juan-manuel-landa.netlify.app/en/#certificaciones"><img src="https://img.shields.io/badge/MICROSTRATEGY-CERTIFIED-D9232E?style=for-the-badge&labelColor=1E293B&logo=microstrategy&logoColor=white" align="center" alt="MicroStrategy Certified" /></a> &nbsp;**Project Architect, ONE Certified Professional, Developer, and Database Administrator.**
-- <a href="https://www.credly.com/badges/21eb9cd7-3e43-4083-ae7e-729422a28fb0/public_url"><img src="https://img.shields.io/badge/ALATION-CERTIFIED-2563EB?style=for-the-badge&labelColor=1E293B" align="center" alt="Alation Certified" /></a> &nbsp;**Certified Consultant (Data Governance & Catalog).**
+- <a href="https://www.credly.com/badges/21eb9cd7-3e43-4083-ae7e-729422a28fb0/public_url"><img src="https://img.shields.io/badge/ALATION-CERTIFIED-2563EB?style=for-the-badge&labelColor=1E293B" align="center" alt="Alation Certified" /></a> &nbsp;**Consultant (Data Governance & Catalog).**
 - <a href="https://www.virtualbadge.io/certificate-validator?credential=c2243c67-5d0f-48fa-9e72-b660e37f5d1e"><img src="https://img.shields.io/badge/SODA-DATA_QUALITY-0EA5E9?style=for-the-badge&labelColor=1E293B" align="center" alt="Soda Data Quality" /></a> &nbsp;**Cloud Fundamentals.**
 
 ---
