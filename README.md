@@ -5,12 +5,12 @@
 I bridge the gap between traditional Business Intelligence and modern, AI-driven data architectures to build scalable data products.
 
 - 🧠 **Focus:** Designing robust ETL pipelines, deploying predictive analytics apps, and automating enterprise reporting.
-- ⚙️ **Impact:** Proven track record of reducing manual data errors by up to **60%** and improving analytical response times by **50%** in corporate environments through automated ETL workflows, SQL optimization, and data quality controls.
-- 🎓 **Background:** Computer Engineer (UADE) with advanced certifications in Data Governance, Quality, and Analytics.
+- ⚙️ **Impact:** Proven track record of reducing manual reporting errors by **60%**, cutting response times by **50%**, and reducing ETL load times by **30%** in corporate environments through automated workflows, SQL optimization, and data quality controls.
+- 🎓 **Background:** Computer Engineer (UADE) with industry certifications in BI Architecture, Data Governance, and Data Quality.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-juan--manuel--landa.netlify.app-1E293B?style=flat-square&logo=netlify&logoColor=white)](https://juan-manuel-landa.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-juan--manuel--landa.netlify.app-1E293B?style=flat-square&logo=netlify&logoColor=white)](https://juan-manuel-landa.netlify.app/en/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20Manuel%20Landa-0A66C2?style=flat-square)](https://www.linkedin.com/in/juan-manuel-landa/)
-[![Contact](https://img.shields.io/badge/Contact-Email-1E293B?style=flat-square&logo=gmail&logoColor=white)](mailto:juanmanuel93@duck.com)
+[![Contact](https://img.shields.io/badge/Contact-juanmanuel93%40duck.com-1E293B?style=flat-square)](mailto:juanmanuel93@duck.com)
 
 ---
 
@@ -34,9 +34,9 @@ I bridge the gap between traditional Business Intelligence and modern, AI-driven
 
 ### 🏆 **Certifications & Data Governance**
 
-- <img src="https://img.shields.io/badge/MICROSTRATEGY-CERTIFIED-D9232E?style=for-the-badge&labelColor=1E293B&logo=microstrategy&logoColor=white" align="center" alt="MicroStrategy Certified" /> &nbsp;**Project Architect, Administrator, Database Administrator, and ONE Professional.**
-- <img src="https://img.shields.io/badge/ALATION-CERTIFIED-2563EB?style=for-the-badge&labelColor=1E293B" align="center" alt="Alation Certified" /> &nbsp;**Professional - Consultant & Seller.**
-- <img src="https://img.shields.io/badge/SODA-DATA_QUALITY-0EA5E9?style=for-the-badge&labelColor=1E293B" align="center" alt="Soda Data Quality" /> &nbsp;**Cloud Fundamentals.**
+- <a href="https://juan-manuel-landa.netlify.app/en/#certificaciones"><img src="https://img.shields.io/badge/MICROSTRATEGY-CERTIFIED-D9232E?style=for-the-badge&labelColor=1E293B&logo=microstrategy&logoColor=white" align="center" alt="MicroStrategy Certified" /></a> &nbsp;**Project Architect, ONE Certified Professional, Developer, and Database Administrator.**
+- <a href="https://www.credly.com/badges/21eb9cd7-3e43-4083-ae7e-729422a28fb0/public_url"><img src="https://img.shields.io/badge/ALATION-CERTIFIED-2563EB?style=for-the-badge&labelColor=1E293B" align="center" alt="Alation Certified" /></a> &nbsp;**Certified Consultant (Data Governance & Catalog).**
+- <a href="https://www.virtualbadge.io/certificate-validator?credential=c2243c67-5d0f-48fa-9e72-b660e37f5d1e"><img src="https://img.shields.io/badge/SODA-DATA_QUALITY-0EA5E9?style=for-the-badge&labelColor=1E293B" align="center" alt="Soda Data Quality" /></a> &nbsp;**Cloud Fundamentals.**
 
 ---
 
@@ -54,15 +54,15 @@ I bridge the gap between traditional Business Intelligence and modern, AI-driven
 
 **Business Intelligence & Analytics**
 
-![MicroStrategy](https://img.shields.io/badge/MicroStrategy-1E293B?style=for-the-badge&logo=microstrategy&logoColor=D9232E) ![Power BI](https://img.shields.io/badge/Power_BI-1E293B?style=for-the-badge&logo=powerbi&logoColor=F2C811) ![Tableau](https://img.shields.io/badge/Tableau-1E293B?style=for-the-badge&logo=tableau&logoColor=E97627) ![Looker](https://img.shields.io/badge/Looker-1E293B?style=for-the-badge&logo=looker&logoColor=4285F4) ![Streamlit](https://img.shields.io/badge/Streamlit-1E293B?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+![MicroStrategy](https://img.shields.io/badge/MicroStrategy-1E293B?style=for-the-badge&logo=microstrategy&logoColor=D9232E) ![Power BI](https://img.shields.io/badge/Power_BI-1E293B?style=for-the-badge&logo=powerbi&logoColor=F2C811) ![Tableau](https://img.shields.io/badge/Tableau-1E293B?style=for-the-badge&logo=tableau&logoColor=E97627) ![Looker Studio](https://img.shields.io/badge/Looker_Studio-1E293B?style=for-the-badge&logo=looker&logoColor=4285F4) ![Streamlit](https://img.shields.io/badge/Streamlit-1E293B?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
 
 **Databases & Cloud**
 
-![Google Cloud](https://img.shields.io/badge/GCP-1E293B?style=for-the-badge&logo=google-cloud&logoColor=4285F4) ![BigQuery](https://img.shields.io/badge/BigQuery-1E293B?style=for-the-badge&logo=google-bigquery&logoColor=669DF6) ![Amazon Redshift](https://img.shields.io/badge/Amazon_Redshift-1E293B?style=for-the-badge&logo=amazonredshift&logoColor=8C4FFF) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E293B?style=for-the-badge&logo=postgresql&logoColor=60A5FA) ![SQL Server](https://img.shields.io/badge/SQL_Server-1E293B?style=for-the-badge&logo=microsoft-sql-server&logoColor=CC292B)
+![Google Cloud](https://img.shields.io/badge/GCP-1E293B?style=for-the-badge&logo=google-cloud&logoColor=4285F4) ![BigQuery](https://img.shields.io/badge/BigQuery-1E293B?style=for-the-badge&logo=google-bigquery&logoColor=669DF6) ![Amazon Redshift](https://img.shields.io/badge/Amazon_Redshift-1E293B?style=for-the-badge&logo=amazonredshift&logoColor=8C4FFF) ![SQL Server](https://img.shields.io/badge/SQL_Server-1E293B?style=for-the-badge&logo=microsoft-sql-server&logoColor=CC292B) ![SQLite](https://img.shields.io/badge/SQLite-1E293B?style=for-the-badge&logo=sqlite&logoColor=38BDF8)
 
 **Programming, AI & Data Science**
 
-![Python](https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=38BDF8) ![SQL](https://img.shields.io/badge/SQL-1E293B?style=for-the-badge) ![LangChain](https://img.shields.io/badge/LangChain-1E293B?style=for-the-badge&logo=langchain&logoColor=34D399) ![XGBoost](https://img.shields.io/badge/XGBoost-1E293B?style=for-the-badge&logo=xgboost&logoColor=white) ![SHAP](https://img.shields.io/badge/SHAP-1E293B?style=for-the-badge) ![Selenium](https://img.shields.io/badge/Selenium-1E293B?style=for-the-badge&logo=selenium&logoColor=43B02A)
+![Python](https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=38BDF8) ![SQL](https://img.shields.io/badge/SQL-1E293B?style=for-the-badge) ![LangChain](https://img.shields.io/badge/LangChain-1E293B?style=for-the-badge&logo=langchain&logoColor=34D399) ![XGBoost](https://img.shields.io/badge/XGBoost-1E293B?style=for-the-badge&logo=xgboost&logoColor=white) ![SHAP](https://img.shields.io/badge/SHAP-1E293B?style=for-the-badge) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1E293B?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
 
 **CI/CD & DevOps**
 
