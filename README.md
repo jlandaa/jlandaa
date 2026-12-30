@@ -64,7 +64,7 @@ I bridge the gap between traditional Business Intelligence and modern, AI-driven
 
 ![Python](https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=38BDF8) ![SQL](https://img.shields.io/badge/SQL-1E293B?style=for-the-badge) ![LangChain](https://img.shields.io/badge/LangChain-1E293B?style=for-the-badge&logo=langchain&logoColor=34D399) ![XGBoost](https://img.shields.io/badge/XGBoost-1E293B?style=for-the-badge&logo=xgboost&logoColor=white) ![SHAP](https://img.shields.io/badge/SHAP-1E293B?style=for-the-badge) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1E293B?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
 
-**CI/CD & DevOps**
+**CI/CD & DataOps**
 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1E293B?style=for-the-badge&logo=github-actions&logoColor=2088FF) ![Docker](https://img.shields.io/badge/Docker-1E293B?style=for-the-badge&logo=docker&logoColor=2496ED) ![Pytest](https://img.shields.io/badge/Pytest-1E293B?style=for-the-badge&logo=pytest&logoColor=0A9EDC) ![Ruff](https://img.shields.io/badge/Ruff-1E293B?style=for-the-badge&logo=ruff&logoColor=D7FF64)
 
@@ -79,14 +79,6 @@ I bridge the gap between traditional Business Intelligence and modern, AI-driven
 
 ### 📊 **GitHub Activity**
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-one-pi-50.vercel.app/?user=jlandaa&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8&hide_border=true&v=104" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats-one-pi-50.vercel.app/?user=jlandaa&background=FFFFFF&ring=0A66C2&fire=0A66C2&currStreakNum=0A192F&sideNums=0A192F&currStreakLabel=0A66C2&sideLabels=475569&dates=64748B&hide_border=true&v=104" />
-    <img alt="GitHub Streak" src="https://github-readme-streak-stats-one-pi-50.vercel.app/?user=jlandaa&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8&hide_border=true&v=104" width="60%" />
-  </picture>
-</div>
-<br>
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph-phi-ten.vercel.app/graph?username=jlandaa&bg_color=0D1117&color=94A3B8&line=38BDF8&point=E2E8F0&area=true&area_color=1E293B&hide_border=true&hide_title=true" />
