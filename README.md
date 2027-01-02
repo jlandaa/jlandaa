@@ -2,10 +2,11 @@
 
 ### 💫 **About Me**
 
-I bridge the gap between traditional Business Intelligence and modern, AI-driven data architectures to build scalable data products.
+**Data & Analytics Engineer** bridging Enterprise Business Intelligence and modern, AI-driven data architectures to build scalable data products.
 
-- 🧠 **Focus:** Designing robust ETL pipelines, deploying predictive analytics apps, and automating enterprise reporting.
+- 🎯 **Open to:** Full-time **Data & Analytics Engineer** roles (bringing Enterprise BI & Applied AI capabilities).
 - ⚙️ **Impact:** Proven track record of reducing manual reporting errors by **60%**, cutting response times by **50%**, and reducing ETL load times by **30%** in corporate environments through automated workflows, SQL optimization, and data quality controls.
+- 🚀 **Building (`JML Data & AI`):** End-to-end Lakehouse ETL pipelines (`Databricks`, `PySpark`, `Delta Lake`), enterprise BI models, and interactive AI/ML apps on real-world market datasets (finance, retail intelligence & credit risk).
 - 🎓 **Background:** Computer Engineer (UADE) with industry certifications in BI Architecture, Data Governance, and Data Quality.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-juan--manuel--landa.netlify.app-1E293B?style=flat-square&logo=netlify&logoColor=white)](https://juan-manuel-landa.netlify.app/en/)
@@ -22,13 +23,13 @@ I bridge the gap between traditional Business Intelligence and modern, AI-driven
   <a href="https://github.com/jlandaa/Portfolio-Monitor"><img src="https://raw.githubusercontent.com/jlandaa/Portfolio-Monitor/main/ci_status.svg?v=2" alt="CI Quality Status" /></a>
 </p>
 
-| Solution | Focus & Stack | Links |
+| Solution | Highlights & Stack | Links |
 | :--- | :--- | :--- |
-| 🤖 **Sales AI Chatbot** | Text-to-SQL & visual analytics (`LangChain`, `Groq/Ollama`, `BigQuery`, `Docker`, `Streamlit`) | [Live App](https://jml-ventas-ai.streamlit.app/) · [Code](https://github.com/jlandaa/Sales-AI-Chatbot) |
-| 📈 **ADR Dashboard** | 5y quantitative ETL, Markowitz & PDF Tear Sheets (`Python`, `NumPy`, `SQLite`, `Plotly`, `Streamlit`) | [Live App](https://jml-dashboard-adr.streamlit.app/) · [Code](https://github.com/jlandaa/ETL-ADR-Argentina) |
-| 💳 **Smart Credit ML** | Explainable credit risk scoring (`XGBoost`, `SHAP`, `BigQuery`, `Looker Studio`, `Streamlit`) | [Live App](https://jml-smartcredit-ml.streamlit.app/) · [Code](https://github.com/jlandaa/Smart-Credit-ML) |
-| 🛒 **Retail Price Scraper** | Automated competitive pricing ETL (`Databricks`, `PySpark`, `Delta Lake`, `Power BI`) | [Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYzFhNWJmMzQtNTllYS00ODNkLTlkOTYtMDQyNmMzNzRiYjQ4IiwidCI6IjZjYmMyOTllLWIxZDUtNDJjZi1hMWRjLTgwNjZmMTdiN2QwNyIsImMiOjR9) · [Code](https://github.com/jlandaa/Retail-Price-Scraper) |
-| ⚙️ **Portfolio Monitor** | Serverless DataOps & CI/CD observability (`GitHub Actions`, `Python`, `Selenium`) | [Actions](https://github.com/jlandaa/Portfolio-Monitor/actions) · [Code](https://github.com/jlandaa/Portfolio-Monitor) |
+| 🤖 **Sales-AI-Chatbot** | Text-to-SQL with read-only guardrails & BigQuery FinOps cap (`LangChain`, `Groq/Ollama`, `BigQuery`, `Docker`, `Streamlit`) | [Live App](https://jml-ventas-ai.streamlit.app/) · [Code](https://github.com/jlandaa/Sales-AI-Chatbot) |
+| 📈 **ETL-ADR-Argentina** | 5y quantitative ETL, Markowitz, VaR/CVaR, PDF Tear Sheets & **21 Pytest checks** (`Python`, `NumPy`, `SQLite`, `Plotly`, `Streamlit`) | [Live App](https://jml-dashboard-adr.streamlit.app/) · [Code](https://github.com/jlandaa/ETL-ADR-Argentina) |
+| 💳 **Smart-Credit-ML** | Explainable credit scoring — **0.9099 ROC-AUC**, **77% recall** (`XGBoost`, `SHAP`, `BigQuery`, `Looker Studio`, `Streamlit`) | [Live App](https://jml-smartcredit-ml.streamlit.app/) · [Code](https://github.com/jlandaa/Smart-Credit-ML) |
+| 🛒 **Retail-Price-Scraper** | Automated Medallion ETL & competitive pricing BI (`Databricks`, `PySpark`, `Delta Lake`, `Unity Catalog`, `Power BI DAX`) | [Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYzFhNWJmMzQtNTllYS00ODNkLTlkOTYtMDQyNmMzNzRiYjQ4IiwidCI6IjZjYmMyOTllLWIxZDUtNDJjZi1hMWRjLTgwNjZmMTdiN2QwNyIsImMiOjR9) · [Code](https://github.com/jlandaa/Retail-Price-Scraper) |
+| ⚙️ **Portfolio-Monitor** | Serverless DataOps uptime monitoring, auto-wake & live CI badges (`GitHub Actions`, `Python`, `Selenium`) | [Actions](https://github.com/jlandaa/Portfolio-Monitor/actions) · [Code](https://github.com/jlandaa/Portfolio-Monitor) |
 
 ---
 
@@ -67,13 +68,6 @@ I bridge the gap between traditional Business Intelligence and modern, AI-driven
 **CI/CD & DataOps**
 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1E293B?style=for-the-badge&logo=github-actions&logoColor=2088FF) ![Docker](https://img.shields.io/badge/Docker-1E293B?style=for-the-badge&logo=docker&logoColor=2496ED) ![Pytest](https://img.shields.io/badge/Pytest-1E293B?style=for-the-badge&logo=pytest&logoColor=0A9EDC) ![Ruff](https://img.shields.io/badge/Ruff-1E293B?style=for-the-badge&logo=ruff&logoColor=D7FF64)
-
----
-
-### ⚡ **Current Focus**
-
-- 🎯 **Open to:** Full-time corporate roles as a **Data Engineer**, **Analytics Engineer**, or **BI Developer / Consultant**.
-- 🚀 **Currently building:** End-to-end data products integrating Lakehouse ETL automation (`Databricks`, `PySpark` & `Delta Lake`) with enterprise BI platforms, alongside interactive `Streamlit` & AI applications powered by real-world market datasets (finance, retail intelligence & credit risk).
 
 ---
 
